@@ -1,0 +1,12 @@
+C:\Users\MABASA NHLOHLOTELO\Documents\VB.net\student_department\student_department\bin\Debug\student_department.exe.config
+C:\Users\MABASA NHLOHLOTELO\Documents\VB.net\student_department\student_department\bin\Debug\student_department.exe
+C:\Users\MABASA NHLOHLOTELO\Documents\VB.net\student_department\student_department\bin\Debug\student_department.pdb
+C:\Users\MABASA NHLOHLOTELO\Documents\VB.net\student_department\student_department\bin\Debug\student_department.xml
+C:\Users\MABASA NHLOHLOTELO\Documents\VB.net\student_department\student_department\obj\Debug\student_department.Form1.resources
+C:\Users\MABASA NHLOHLOTELO\Documents\VB.net\student_department\student_department\obj\Debug\student_department.Resources.resources
+C:\Users\MABASA NHLOHLOTELO\Documents\VB.net\student_department\student_department\obj\Debug\student_department.vbproj.GenerateResource.Cache
+C:\Users\MABASA NHLOHLOTELO\Documents\VB.net\student_department\student_department\obj\Debug\student_department.exe
+C:\Users\MABASA NHLOHLOTELO\Documents\VB.net\student_department\student_department\obj\Debug\student_department.xml
+C:\Users\MABASA NHLOHLOTELO\Documents\VB.net\student_department\student_department\obj\Debug\student_department.pdb
+C:\Users\MABASA NHLOHLOTELO\Documents\VB.net\student_department\student_department\obj\Debug\student_department.frmDepartment.resources
+C:\Users\MABASA NHLOHLOTELO\Documents\VB.net\student_department\student_department\obj\Debug\student_department.frmStudent.resources
